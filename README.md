@@ -35,6 +35,7 @@
 |---|---|
 | **Role** | Data Analyst / Data Collector |
 | **Focus** | 데이터 전처리 · 데이터 시각화 · 데이터 분석 |
+| **Training** | 아이티윌 「머신러닝을 활용한 데이터 분석 부트캠프」 수료 · 2026.01 ~ 2026.07 (920시간) |
 | **License** | `SQLD` `ADsP` `사회조사분석사 2급` |
 | **Contact** | sonsaeyeon22@gmail.com |
 | **Study Log** | [데이터 분석 학습 노트](https://blog.naver.com/hellohandbird) |
@@ -80,6 +81,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white)
+
 ---
 
 ## ⭐ Featured Project
@@ -120,7 +122,8 @@
 | 10 | (미정) | 머신러닝 · 군집 | — | ![예정](https://img.shields.io/badge/예정-6E7681?style=flat-square) |
 
 
-**공통 모듈** — 품질 점검(`my_qtcheck`) · 시각화(`my_plot`) · 통계 검정(`my_stats`) · 전처리(`my_prep`) · 선형회귀(`my_ols`) · 로지스틱 회귀(`my_logit`)
+**공통 모듈** — 품질 점검(`my_qtcheck`) · 시각화(`my_plot`) · 통계 검정(`my_stats`) · 전처리(`my_prep`) · 선형회귀(`my_ols`) · 로지스틱 회귀(`my_logit`) · 머신러닝(`my_ml`)
+> 아이티윌 「머신러닝을 활용한 데이터 분석 부트캠프」 주영아 강사님 수업 코드를 따라 구현한 모듈이며, 저작권은 원저작자에게 있습니다.
 
 ---
 
