@@ -100,6 +100,12 @@
 |:--:|:--:|:--:|:--:|:--:|
 | 2026 · 4인 | 🇯🇵 일본 파트 전담<br/>(리뷰 수집 · 전처리 · 토픽 분류 · EDA · SHAP 분석) | Python · Selenium · Kiwi · statsmodels · scikit-learn · SHAP | [📝](<https://github.com/babypotatos/workspace/blob/main/CreamyView_report/README_CreamyView.md>) | [📄](<https://github.com/babypotatos/workspace/blob/main/CreamyView_report/CreamyView_report.pdf>) |
 
+#### ➕ 후속 작업 : MySQL 적재 · SQL 검증
+
+| 작업 내용 | 사용 기술 | 노트북 |
+|:--|:--:|:--:|
+| 프로젝트 분석 데이터를 MySQL에 적재하고,<br/>JOIN · 윈도우 함수로 국가별 집계와 사전 가설 4개를 SQL로 다시 확인 | MySQL · SQLAlchemy | [![MySQL Notebook](https://img.shields.io/badge/Notebook-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](<https://github.com/babypotatos/workspace/blob/main/CreamyView_report/CreamyView_MySQL.ipynb>) |
+
 > 🗄️ **후속 작업 · MySQL** — 프로젝트 분석 데이터를 MySQL에 적재하고, JOIN · 윈도우 함수로 국가별 집계와 사전 가설 4개를 SQL로 다시 확인했습니다. [📓 노트북](<https://github.com/babypotatos/workspace/blob/main/CreamyView_report/CreamyView_MySQL.ipynb>)
 
 <a href="https://github.com/babypotatos/workspace/blob/main/CreamyView_report.pdf">
