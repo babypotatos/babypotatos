@@ -50,13 +50,18 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 ![statsmodels](https://img.shields.io/badge/statsmodels-4051B5)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)
 ![Kiwi](https://img.shields.io/badge/Kiwi-2EA043)
 ![GeoPandas](https://img.shields.io/badge/GeoPandas-139C5A)
 ![PySAL](https://img.shields.io/badge/PySAL-1F6FB2)
+
+**Database**
+
+![SQL](https://img.shields.io/badge/SQL-336791)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white)
 
 **Machine Learning**
 
@@ -95,6 +100,8 @@
 |:--:|:--:|:--:|:--:|:--:|
 | 2026 · 4인 | 🇯🇵 일본 파트 전담<br/>(리뷰 수집 · 전처리 · 토픽 분류 · EDA · SHAP 분석) | Python · Selenium · Kiwi · statsmodels · scikit-learn · SHAP | [📝](<https://github.com/babypotatos/workspace/blob/main/CreamyView_report/README_CreamyView.md>) | [📄](<https://github.com/babypotatos/workspace/blob/main/CreamyView_report/CreamyView_report.pdf>) |
 
+> 🗄️ **후속 작업 · MySQL** — 프로젝트 분석 데이터를 MySQL에 적재하고, JOIN · 윈도우 함수로 국가별 집계와 사전 가설 4개를 SQL로 다시 확인했습니다. [📓 노트북](<https://github.com/babypotatos/workspace/blob/main/CreamyView_report/CreamyView_MySQL.ipynb>)
+
 <a href="https://github.com/babypotatos/workspace/blob/main/CreamyView_report.pdf">
   <img src="./creamyview_cover.png" width="100%"/>
 </a>
@@ -118,8 +125,8 @@
 | 06 | 당뇨병 발병 요인 분석 | 로지스틱 회귀 | 정확도의 함정 · 임계값 조정 | [📝](<https://github.com/babypotatos/workspace/blob/main/당뇨병 발병 요인 분석/README_당뇨병_발병_요인_분석.md>) | [📓](<https://github.com/babypotatos/workspace/blob/main/당뇨병 발병 요인 분석/당뇨병 발병 요인 분석.ipynb>) |
 | 07 | 캘리포니아 주택가격 결정요인 | 머신러닝 · 예측 | 공간 군집 파생변수 · SHAP 해석 | [📝](<https://github.com/babypotatos/workspace/blob/main/캘리포니아 주택가격 결정요인/README_캘리포니아_주택가격.md>) | [📓](<https://github.com/babypotatos/workspace/blob/main/캘리포니아 주택가격 결정요인/캘리포니아 주택가격 결정요인.ipynb>) |
 | 08 | 타이타닉 생존 요인 분석 | 로지스틱 회귀 · 머신러닝 · 분류 | 호칭 · 가족 규모 파생변수 · SHAP으로 대가족 기준 재확인 | [📝](<https://github.com/babypotatos/workspace/blob/main/타이타닉 생존 요인 분석/README_타이타닉_생존_요인_분석.md>) | [📓](<https://github.com/babypotatos/workspace/blob/main/타이타닉 생존 요인 분석/타이타닉 생존 요인 분석.ipynb>) |
-| 09 | (미정) | 머신러닝 · 분류 | — | ![예정](https://img.shields.io/badge/예정-6E7681?style=flat-square) |
-| 10 | (미정) | 머신러닝 · 군집 | — | ![예정](https://img.shields.io/badge/예정-6E7681?style=flat-square) |
+| 09 | (미정) | 머신러닝 · 분류 | — | ![예정](https://img.shields.io/badge/예정-6E7681?style=flat-square) | — |
+| 10 | (미정) | 머신러닝 · 군집 | — | ![예정](https://img.shields.io/badge/예정-6E7681?style=flat-square) | — |
 
 
 **공통 모듈** — 품질 점검(`my_qtcheck`) · 시각화(`my_plot`) · 통계 검정(`my_stats`) · 전처리(`my_prep`) · 선형회귀(`my_ols`) · 로지스틱 회귀(`my_logit`) · 머신러닝(`my_ml`)
